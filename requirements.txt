@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+rouge_score
+py7zr
+accelerate
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
